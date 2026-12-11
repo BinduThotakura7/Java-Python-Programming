@@ -1,0 +1,30 @@
+# 02-java
+
+[Repository home](../README.md)
+
+Follow these topics from top to bottom. Check off a topic after practice and verification.
+
+- [ ] [01. Introduction](01-introduction/README.md)
+- [ ] [02. Variables Data Types](02-variables-data-types/README.md)
+- [ ] [03. Operators](03-operators/README.md)
+- [ ] [04. Conditionals](04-conditionals/README.md)
+- [ ] [05. Loops](05-loops/README.md)
+- [ ] [06. Methods](06-methods/README.md)
+- [ ] [07. Arrays](07-arrays/README.md)
+- [ ] [08. Strings](08-strings/README.md)
+- [ ] [09. Oop](09-oop/README.md)
+- [ ] [10. Exceptions](10-exceptions/README.md)
+- [ ] [11. Collections](11-collections/README.md)
+- [ ] [12. Generics](12-generics/README.md)
+- [ ] [13. Lambdas Functional Interfaces](13-lambdas-functional-interfaces/README.md)
+- [ ] [14. Streams Optional](14-streams-optional/README.md)
+- [ ] [15. Multithreading Concurrency](15-multithreading-concurrency/README.md)
+- [ ] [16. File Handling Io Nio](16-file-handling-io-nio/README.md)
+- [ ] [17. Date Time Api](17-date-time-api/README.md)
+- [ ] [18. Modern Java Features](18-modern-java-features/README.md)
+- [ ] [19. Jvm Memory Garbage Collection](19-jvm-memory-garbage-collection/README.md)
+- [ ] [20. Maven Gradle](20-maven-gradle/README.md)
+- [ ] [21. Testing Junit Mockito](21-testing-junit-mockito/README.md)
+- [ ] [22. Debugging Logging](22-debugging-logging/README.md)
+- [ ] [23. Design Principles Patterns](23-design-principles-patterns/README.md)
+- [ ] [24. Java Project Integration](24-java-project-integration/README.md)
