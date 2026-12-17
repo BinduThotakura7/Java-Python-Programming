@@ -5,13 +5,21 @@
 ## Learn in this order
 
 - [ ] 01. Install Python
+      - https://www.youtube.com/watch?v=beZbc4XQ0qk
+      - https://www.youtube.com/watch?v=sNGzpE5By74
 - [ ] 02. Interpreter and REPL
 - [ ] 03. Scripts
 - [ ] 04. Indentation and comments
+- [ ] 05. Numbers and strings
+- [ ] 06. Boolean and None
+- [ ] 07. Assignment
+- [ ] 08. Type conversion
+- [ ] 09. Mutability
 
 ## Resources
 
 - [Video lessons (channel search)](https://www.youtube.com/@coreyms/search?query=Installation%20and%20syntax)
+- https://www.udemy.com/course/100-days-of-code/
 - [Reading / official course](https://cs50.harvard.edu/python/)
 - [Practice platform or guided lab](https://exercism.org/tracks/python)
 
@@ -20,12 +28,6 @@
 - [ ] Demonstrate Install Python with a small example.
 - [ ] Change an input or assumption and predict the result.
 - [ ] Complete an independent exercise; record normal and edge-case results.
-
-## ResolveAI application
-
-- Create importer entry point
-- Target: `apps/data-importer/` in the ResolveAI repository (if applicable).
-- Record evidence or defer until prerequisites are ready.
 
 ## My notes and interview preparation
 

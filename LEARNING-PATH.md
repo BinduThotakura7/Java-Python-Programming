@@ -207,7 +207,7 @@ Open each numbered topic folder and its README. Check off the concepts in sequen
 
 ## 03-python/
 
-### [01-installation-and-syntax/](03-python/01-installation-and-syntax/README.md)
+### [01-installation-and-syntax/](03-python/01-installation-and-variables/README.md)
 
 - [ ] 01. Install Python
 - [ ] 02. Interpreter and REPL
@@ -222,70 +222,70 @@ Open each numbered topic folder and its README. Check off the concepts in sequen
 - [ ] 04. Type conversion
 - [ ] 05. Mutability
 
-### [03-operators/](03-python/03-operators/README.md)
+### [03-operators/](03-python/02-operators/README.md)
 
 - [ ] 01. Arithmetic
 - [ ] 02. Comparison
 - [ ] 03. Boolean operators
 - [ ] 04. Membership and identity
 
-### [04-conditionals/](03-python/04-conditionals/README.md)
+### [04-conditionals/](03-python/03-conditionals/README.md)
 
 - [ ] 01. If elif else
 - [ ] 02. Truthiness
 - [ ] 03. Nested decisions
 - [ ] 04. Match basics
 
-### [05-loops/](03-python/05-loops/README.md)
+### [05-loops/](03-python/04-loops/README.md)
 
 - [ ] 01. For and while
 - [ ] 02. Range
 - [ ] 03. Break continue
 - [ ] 04. Enumerate and zip
 
-### [06-functions-and-scope/](03-python/06-functions-and-scope/README.md)
+### [06-functions-and-scope/](03-python/05-functions-and-scope/README.md)
 
 - [ ] 01. Parameters and return
 - [ ] 02. Default and keyword arguments
 - [ ] 03. Args kwargs
 - [ ] 04. LEGB scope
 
-### [07-strings/](03-python/07-strings/README.md)
+### [07-strings/](03-python/06-strings/README.md)
 
 - [ ] 01. Index and slice
 - [ ] 02. String methods
 - [ ] 03. Formatting f strings
 - [ ] 04. Unicode
 
-### [08-lists-and-tuples/](03-python/08-lists-and-tuples/README.md)
+### [08-lists-and-tuples/](03-python/07-lists-and-tuples/README.md)
 
 - [ ] 01. List operations
 - [ ] 02. Tuple unpacking
 - [ ] 03. Mutability
 - [ ] 04. Sorting and copying
 
-### [09-sets-and-dictionaries/](03-python/09-sets-and-dictionaries/README.md)
+### [09-sets-and-dictionaries/](03-python/08-sets-and-dictionaries/README.md)
 
 - [ ] 01. Set operations
 - [ ] 02. Dictionary lookup
 - [ ] 03. Iteration
 - [ ] 04. Hashable keys
 
-### [10-comprehensions/](03-python/10-comprehensions/README.md)
+### [10-comprehensions/](03-python/09-comprehensions/README.md)
 
 - [ ] 01. List comprehensions
 - [ ] 02. Dict and set comprehensions
 - [ ] 03. Filtering
 - [ ] 04. Nested comprehensions
 
-### [11-modules-and-packages/](03-python/11-modules-and-packages/README.md)
+### [11-modules-and-packages/](03-python/10-modules-and-packages/README.md)
 
 - [ ] 01. Imports
 - [ ] 02. Modules
 - [ ] 03. Packages
 - [ ] 04. Main guard
 
-### [12-files-csv-json/](03-python/12-files-csv-json/README.md)
+### [12-files-csv-json/](03-python/11-files-csv-json/README.md)
 
 - [ ] 01. Pathlib
 - [ ] 02. Context managers
@@ -293,14 +293,14 @@ Open each numbered topic folder and its README. Check off the concepts in sequen
 - [ ] 04. JSON
 - [ ] 05. Encoding
 
-### [13-exceptions/](03-python/13-exceptions/README.md)
+### [13-exceptions/](03-python/12-exceptions/README.md)
 
 - [ ] 01. Try except
 - [ ] 02. Raise
 - [ ] 03. Custom exceptions
 - [ ] 04. Finally and cleanup
 
-### [14-classes-and-objects/](03-python/14-classes-and-objects/README.md)
+### [14-classes-and-objects/](03-python/13-classes-and-objects/README.md)
 
 - [ ] 01. Classes and constructors
 - [ ] 02. Instance and class attributes
@@ -308,42 +308,42 @@ Open each numbered topic folder and its README. Check off the concepts in sequen
 - [ ] 04. Composition
 - [ ] 05. Properties
 
-### [15-dataclasses-and-typing/](03-python/15-dataclasses-and-typing/README.md)
+### [15-dataclasses-and-typing/](03-python/14-dataclasses-and-typing/README.md)
 
 - [ ] 01. Dataclasses
 - [ ] 02. Type annotations
 - [ ] 03. Optional and unions
 - [ ] 04. Static checking
 
-### [16-iterators-and-generators/](03-python/16-iterators-and-generators/README.md)
+### [16-iterators-and-generators/](03-python/15-iterators-and-generators/README.md)
 
 - [ ] 01. Iterable protocol
 - [ ] 02. Iterators
 - [ ] 03. Yield
 - [ ] 04. Lazy processing
 
-### [17-decorators-and-closures/](03-python/17-decorators-and-closures/README.md)
+### [17-decorators-and-closures/](03-python/16-decorators-and-closures/README.md)
 
 - [ ] 01. Closures
 - [ ] 02. Decorators
 - [ ] 03. Arguments and wraps
 - [ ] 04. Use cases
 
-### [18-regular-expressions/](03-python/18-regular-expressions/README.md)
+### [18-regular-expressions/](03-python/17-regular-expressions/README.md)
 
 - [ ] 01. Patterns and character classes
 - [ ] 02. Groups
 - [ ] 03. Search match and substitution
 - [ ] 04. Validation
 
-### [19-virtual-environments-pip-uv/](03-python/19-virtual-environments-pip-uv/README.md)
+### [19-virtual-environments-pip-uv/](03-python/18-virtual-environments-pip-uv/README.md)
 
 - [ ] 01. Virtual environments
 - [ ] 02. pip
 - [ ] 03. pyproject.toml
 - [ ] 04. uv and lockfiles
 
-### [20-http-clients/](03-python/20-http-clients/README.md)
+### [20-http-clients/](03-python/19-http-clients/README.md)
 
 - [ ] 01. HTTP requests
 - [ ] 02. JSON responses
@@ -351,7 +351,7 @@ Open each numbered topic folder and its README. Check off the concepts in sequen
 - [ ] 04. Error handling
 - [ ] 05. Retries
 
-### [21-asyncio-and-concurrency/](03-python/21-asyncio-and-concurrency/README.md)
+### [21-asyncio-and-concurrency/](03-python/20-asyncio-and-concurrency/README.md)
 
 - [ ] 01. Coroutines
 - [ ] 02. Await
@@ -359,7 +359,7 @@ Open each numbered topic folder and its README. Check off the concepts in sequen
 - [ ] 04. Cancellation
 - [ ] 05. Threads vs processes
 
-### [22-pytest-and-mocking/](03-python/22-pytest-and-mocking/README.md)
+### [22-pytest-and-mocking/](03-python/21-pytest-and-mocking/README.md)
 
 - [ ] 01. Assertions
 - [ ] 02. Fixtures
@@ -367,7 +367,7 @@ Open each numbered topic folder and its README. Check off the concepts in sequen
 - [ ] 04. Mocking
 - [ ] 05. Coverage
 
-### [23-logging-and-debugging/](03-python/23-logging-and-debugging/README.md)
+### [23-logging-and-debugging/](03-python/22-logging-and-debugging/README.md)
 
 - [ ] 01. Logging levels
 - [ ] 02. Exceptions and tracebacks
